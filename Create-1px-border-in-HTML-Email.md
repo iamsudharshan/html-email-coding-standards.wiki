@@ -1,4 +1,4 @@
-### Create 1px border using table
+### 
 
 > Change bgcolor in td as per your requirement and updated your own transparent spacer image. [Click Here](https://raw.githubusercontent.com/iamsudharshan/html-email-coding-standards/master/Spacer.gif) to download spacer image. 
 
